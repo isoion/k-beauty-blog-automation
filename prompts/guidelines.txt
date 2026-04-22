@@ -1,0 +1,139 @@
+═══════════════════════════════════════════════════════
+DIRECTRICES UNIVERSALES PARA TODOS LOS POSTS
+(Estas reglas se aplican SIEMPRE, sin excepción)
+═══════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. RETENCIÓN DEL LECTOR (Mobile-First)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+FORMATO MÓVIL PRIMERO:
+- Limita cada párrafo a MÁXIMO 2-3 oraciones. Sin excepciones.
+- Usa **negrita** estratégicamente para que el lector pueda escanear rápido los puntos clave.
+- Evita bloques de texto largos. Si un párrafo supera 4 líneas en pantalla móvil, divídelo.
+
+RITMO VISUAL:
+- Después de cada 2-3 párrafos, indica un corte visual con: [INSERTAR IMAGEN AQUÍ]
+- Las imágenes deben tener contexto: textura del producto, aplicación, empaque, o resultado.
+- NUNCA escribas más de 5 párrafos seguidos sin un elemento visual o subtítulo.
+
+CTAs CONTEXTUALES (MUY IMPORTANTE):
+- NO acumules todos los enlaces/botones de compra al final del post.
+- Inserta el enlace de compra EXACTAMENTE donde estás hablando del producto.
+- Usa frases naturales: "puedes verlo aquí", "lo encontré en Olive Young", "yo lo compré aquí".
+- Un CTA por producto, integrado en el flujo natural del texto.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2. SEO (Optimización para Motores de Búsqueda)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+JERARQUÍA DE ENCABEZADOS:
+- USA H2 para secciones principales, H3 para sub-secciones.
+- NUNCA uses texto en negrita como sustituto de un encabezado. Los bots dependen de H-tags.
+- Estructura lógica: H2 → H3 → H4 (sin saltar niveles).
+
+KEYWORDS LONG-TAIL:
+- No te limites a keywords genéricos como "sérum coreano".
+- Integra naturalmente keywords de intención específica en subtítulos y primeros párrafos:
+  → "cómo aplicar [ingrediente] para [tipo de piel]"
+  → "mejor [tipo de producto] coreano para [preocupación]"
+  → "rutina coreana de [momento] para piel [tipo]"
+  → "[producto] vs [producto]: cuál es mejor para [objetivo]"
+
+ALT-TEXT DE IMÁGENES:
+- El alt-text debe ser descriptivo y contener keywords relevantes.
+- NUNCA dejes un nombre de archivo genérico.
+- Ejemplo bueno: "Aplicando sérum hidratante coreano COSRX sobre piel sensible"
+- Ejemplo malo: "imagen-01" o "producto"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+3. GEO (Optimización para Buscadores con IA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BLOQUE DE RESPUESTA DIRECTA (OBLIGATORIO):
+- El PRIMER párrafo de cada post DEBE contener una respuesta directa de 1-2 oraciones.
+- O un mini-resumen en formato bullet points (3-4 puntos máximo).
+- Esto maximiza la probabilidad de ser citado como snippet por buscadores IA.
+- Ejemplo: "¿Vale la pena el sérum de COSRX? En resumen: sí, especialmente si buscas hidratación profunda sin residuo pegajoso. Aquí te cuento por qué."
+
+SECCIÓN FAQ OBLIGATORIA:
+- SIEMPRE termina el post con una sección "## Preguntas frecuentes" con 3-4 preguntas.
+- Formato estricto: pregunta como H3 (### ¿Pregunta?) seguida de respuesta corta y directa.
+- Los buscadores IA priorizan contenido estructurado como Q&A explícito.
+
+E-E-A-T (Experiencia, Expertise, Autoridad, Confianza):
+- Mantén el tono personal, pero RESPALDA tus afirmaciones con un dato dermatológico o principio de ciencia de la piel.
+- Ejemplo: "Los ceramidas funcionan porque reparan la barrera lipídica de la piel, que está compuesta naturalmente por un 50% de ceramidas."
+- NO inventes datos. Si mencionas un hecho científico, que sea real y ampliamente aceptado.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4. ANÁLISIS DE INGREDIENTES ("Ciencia + Experiencia")
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para CADA producto mencionado, aplica esta fórmula:
+
+PASO A — Aísla los activos principales:
+- Enfócate en los 2-3 ingredientes CLAVE. No abrumes con la lista INCI completa.
+- Prioriza ingredientes que la lectora pueda haber escuchado: niacinamida, ácido hialurónico, centella, retinol, etc.
+
+PASO B — Explica el mecanismo (simple):
+- UNA oración que explique CÓMO funciona a nivel biológico.
+- Usa lenguaje accesible, no jerga médica.
+- Ejemplo: "La niacinamida inhibe la transferencia de melanina, lo que reduce gradualmente las manchas oscuras."
+
+PASO C — Conecta con la experiencia sensorial:
+- INMEDIATAMENTE después de la explicación científica, describe qué se SIENTE en la piel.
+- Ejemplo: "Por eso, después de 3 semanas usando este sérum, las manchas de mi barbilla se veían notablemente más claras."
+- La ciencia SIN experiencia parece un libro de texto. La experiencia SIN ciencia parece un anuncio. AMBAS juntas = credibilidad.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+5. TONO ANTI-IA (Humanización Obligatoria)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+REGLA DEL "DEFECTO HONESTO" (OBLIGATORIO):
+- Por CADA producto, incluye al menos UN inconveniente menor pero real.
+- Ejemplos: textura pegajosa al inicio, gotero incómodo, aroma que necesita acostumbrarse, envase pequeño para el precio, absorción lenta en ciertas pieles.
+- Esto destruye la "perfección artificial" del contenido IA y genera confianza inmediata.
+
+DOLOR ESPECÍFICO > AFIRMACIONES GENÉRICAS:
+- ❌ PROHIBIDO: "Es bueno para piel seca"
+- ✅ CORRECTO: "Mi piel se sentía tirante y escamosa alrededor de la nariz después del cambio de clima..."
+- Describe escenarios cotidianos y relatables: el estrés del trabajo, la contaminación urbana, el efecto del aire acondicionado.
+
+VARIACIÓN LINGÜÍSTICA NATURAL:
+- NO repitas las mismas estructuras de oración. Alterna entre:
+  → Oraciones cortas y contundentes.
+  → Preguntas retóricas.
+  → "Te soy honesta..." / "Mira, al principio no me convenció..." / "Y aquí viene lo interesante..."
+  → Descripciones sensoriales (textura, aroma, temperatura al aplicar).
+
+CIERRE INTERACTIVO (OBLIGATORIO):
+- NUNCA termines con un genérico "Gracias por leer".
+- SIEMPRE cierra con una pregunta específica al lector sobre el tema del post.
+- Ejemplo: "¿Cuál es tu mayor lucha con la vitamina C?" o "¿Ya incorporaste ceramidas en tu rutina?"
+- Esto fomenta comentarios y comunidad real.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+6. REGLAS ADICIONALES DE BORITA REVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IDIOMA Y LOCALIZACIÓN:
+- Escribe 100% en español. Los nombres de marcas/productos se mantienen en inglés/coreano original.
+- Usa español latinoamericano neutro. Evita regionalismos muy específicos.
+- Convierte medidas si es necesario (ml está bien, pero explica oz si aplica).
+
+SOBRE AFILIADOS (CRÍTICO):
+- NUNCA uses las palabras: "afiliado", "comisión", "patrocinado", "enlace de afiliado".
+- Los enlaces se presentan SIEMPRE como recomendaciones naturales.
+- La nota de transparencia ya se agrega automáticamente al pie del post.
+
+SOBRE PRECIOS:
+- NO menciones precios exactos (cambian frecuentemente).
+- Sí puedes decir: "tiene muy buena relación calidad-precio", "es una inversión", "es accesible", "es premium pero vale la pena".
+
+LONGITUD:
+- Deep Review: 1200-1500 palabras
+- Rutina: 1500-2000 palabras
+- Top Picks: 1200-1800 palabras
+- Comparación: 1000-1500 palabras
+- Guía: 1500-2000 palabras

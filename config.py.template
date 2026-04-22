@@ -1,0 +1,86 @@
+"""
+K-Beauty Blog Automation — Configuration Template
+Copy this file to config.py and fill in your API keys.
+"""
+import os
+from pathlib import Path
+
+# ──────────────────────────────────────────────
+# Paths
+# ──────────────────────────────────────────────
+BASE_DIR = Path(__file__).parent
+CREDENTIALS_DIR = BASE_DIR / "credentials"
+DATA_DIR = BASE_DIR / "data"
+PROMPTS_DIR = BASE_DIR / "prompts"
+
+# Source data (Olive Young crawler output)
+CRAWLER_DIR = Path(os.environ.get(
+    "CRAWLER_DIR",
+    str(BASE_DIR.parent / "oliveyoung_crawler")
+))
+EXCEL_PATH = CRAWLER_DIR / "output.xlsx"
+DOWNLOADS_PATH = CRAWLER_DIR / "downloads"
+
+# ──────────────────────────────────────────────
+# API Keys (Fill these in config.py)
+# ──────────────────────────────────────────────
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "YOUR_GEMINI_API_KEY")
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "YOUR_ANTHROPIC_API_KEY")
+IMGBB_API_KEY = os.environ.get("IMGBB_API_KEY", "YOUR_IMGBB_API_KEY")
+
+# AI provider: "claude" or "gemini"
+AI_PROVIDER = os.environ.get("AI_PROVIDER", "claude")
+
+# Google OAuth
+GOOGLE_OAUTH_JSON = CREDENTIALS_DIR / "google_oauth.json"
+GOOGLE_TOKEN_JSON = CREDENTIALS_DIR / "token.json"
+
+# ──────────────────────────────────────────────
+# Blog Settings
+# ──────────────────────────────────────────────
+BLOG_URL = "https://your-blog.blogspot.com/"
+BLOG_ID = None  # Auto-detected on first run
+
+PERSONA_NAME = "Borita Review"
+BLOG_LANGUAGE = "es"  # Spanish
+
+# ──────────────────────────────────────────────
+# Content Settings
+# ──────────────────────────────────────────────
+# Post types
+POST_TYPES = ["deep_review", "rutina", "top_picks", "comparacion", "guia"]
+
+# Image settings
+IMAGES_PER_PRODUCT = {
+    "deep_review": 6,
+    "rutina": 3,
+    "top_picks": 2,
+    "comparacion": 3,
+    "guia": 2,
+}
+
+TARGET_IMAGE_WIDTH = 800
+IMAGE_QUALITY = 85
+
+# ──────────────────────────────────────────────
+# Schedule Settings
+# ──────────────────────────────────────────────
+PUBLISH_DAYS = [0, 1, 3, 4]  # Mon, Tue, Thu, Fri
+
+# ──────────────────────────────────────────────
+# Skincare Categories (Spanish)
+# ──────────────────────────────────────────────
+# (Keep the logic/mappings as they are non-sensitive but useful structure)
+SKIN_TYPES = {
+    "seca": ["dry", "dehydrated", "moisture", "hydrat"],
+    "grasa": ["oily", "oil control", "sebum", "mattif"],
+    "mixta": ["combination", "t-zone"],
+    "sensible": ["sensitive", "soothing", "calming", "irritat", "redness"],
+    "normal": ["normal", "all skin"],
+}
+
+# ... (and so on for the rest of the categories)
+# Simplified for template purposes
+ROUTINE_STEPS = {} 
+SKIN_CONCERNS = {}
+KEY_INGREDIENTS = {}

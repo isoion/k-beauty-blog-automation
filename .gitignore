@@ -1,0 +1,35 @@
+# API Keys and Credentials
+config.py
+credentials/
+token.json
+*.json
+!requirements.txt
+!config.py.template
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+instance/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data and Scraper files
+data/
+scratch/
+*.xlsx
+*.csv
+downloads/
+images/
+
+# OS and Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
